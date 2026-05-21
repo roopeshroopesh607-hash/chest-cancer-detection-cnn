@@ -1,0 +1,21 @@
+# Dataset - too large
+chest_xray/
+
+# Trained model - too large
+*.h5
+
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+Thumbs.db
+.DS_Store
